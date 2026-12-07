@@ -8,9 +8,10 @@
 <a href="rail_formation_manager.html">v1.1　アプリ起動</a>
 
 ■アプリのダウンロード(zipファイル)<br>
-<a href="rail_formation_manager_package_v1_3.zip" download>最新版ver1.3　アプリダウンロード</a><br>
+<a href="rail_formation_manager_package_v1_4.zip" download>最新版ver1.4　アプリダウンロード</a><br>
 
 〇以前のバージョン<br>
+<a href="rail_formation_manager_package_v1_3.zip" download>ver1.3　アプリダウンロード</a><br>
 <a href="rail_formation_manager_package_v1_2.zip" download>ver1.2　アプリダウンロード</a><br>
 <a href="rail_formation_manager_package.zip" download>ver1.1　アプリダウンロード</a>
 
